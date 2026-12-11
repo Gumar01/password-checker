@@ -1,0 +1,13 @@
+target/
+out/
+*.class
+*.jar
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.jks
